@@ -1,152 +1,128 @@
-# Hi, I'm Md Kamruzzaman👋
 
-### Machine Learning Graduate | Python Backend Developer | AI & MLOps
+<div align="center">
 
-I'm a Machine Learning graduate focused on building **Python backend applications**, integrating **Machine Learning and Generative AI**, and developing reliable, production-ready APIs.
+# Md Kamruzzaman
 
-I enjoy turning ideas into practical software through clean architecture, REST APIs, database design, automated testing, and containerized applications.
+**Python Backend Developer | Machine Learning Graduate**
 
-My goal is to bridge **Backend Engineering and Machine Learning** by building scalable applications and bringing ML models into production through MLOps practices.
+Backend Engineering · AI Applications · MLOps
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-334155?style=flat-square&logo=github&logoColor=white)](https://moon121314.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kamruzzaman-moon-5a83281b7/)
+[![Email](https://img.shields.io/badge/Email-475569?style=flat-square&logo=gmail&logoColor=white)](mailto:kamruzzamanmoon13@gmail.com)
 
-## 🚀 Engineering Focus
-
-- **Backend Engineering:** REST APIs, FastAPI, PostgreSQL, SQLAlchemy, asynchronous Python.
-- **Machine Learning & AI:** ML prediction APIs, RAG applications, LLM integration.
-- **MLOps & Infrastructure:** Docker, MLflow, CI/CD, monitoring, and Kubernetes fundamentals.
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## About Me
 
-**Languages & Backend**
+I'm a Machine Learning graduate focused on building reliable backend systems, scalable APIs, and AI-powered applications using Python.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+My interests lie at the intersection of **Backend Engineering, Machine Learning, and MLOps**, with an emphasis on clean architecture, database consistency, automated testing, and model deployment.
 
-**Database & ORM**
+I aim to build software that is maintainable, reliable, and scalable.
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+## Featured Projects
 
-**Machine Learning & AI**
+### 01. [Factory Traffic Management System](https://github.com/moon121314/factory-traffic-management)
 
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge)
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+A backend system designed to manage factory intersection traffic and process sensor events while maintaining consistent traffic states.
 
-**DevOps, MLOps & Monitoring**
+**Engineering Highlights**
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-
----
-
-## 💻 Featured Projects
-
-### 1. Factory Traffic Management System
-
-A backend system for managing factory intersection traffic states and processing sensor events.
-
-**Key Features**
 - Deterministic traffic state transitions.
-- Sensor-event processing.
-- Database locking and concurrency handling.
-- Emergency-event handling.
+- Sensor-event processing and emergency handling.
+- Database locking and concurrency control.
 
-**Tech Stack:** Python, FastAPI, PostgreSQL, SQLAlchemy.
+**Tech Stack:** Python · FastAPI · PostgreSQL · SQLAlchemy
 
-- [GitHub Repository](https://github.com/moon121314/factory-traffic-management)
-- [Live API Documentation](https://factory-traffic-management-leeq.onrender.com/docs)
-- [Live Dashboard](https://factory-traffic-management-dashboard.onrender.com)
+[Repository](https://github.com/moon121314/factory-traffic-management) · [API Documentation](https://factory-traffic-management-leeq.onrender.com/docs) · [Live Dashboard](https://factory-traffic-management-dashboard.onrender.com)
 
-### 2. Expense Tracker API
+---
 
-A RESTful expense management API with authentication, transaction management, and automated testing.
+### 02. [ML Expense Platform](https://github.com/moon121314/ml-expense-platform)
 
-**Key Features**
-- JWT-based authentication.
-- Expense CRUD operations.
-- Filtering and pagination.
-- Database migrations with Alembic.
-- Automated tests and GitHub Actions CI.
+An end-to-end machine learning platform combining expense classification, model serving, experiment tracking, and monitoring.
 
-**Tech Stack:** FastAPI, PostgreSQL, SQLAlchemy, Alembic, JWT, Docker.
+**Engineering Highlights**
 
-- [GitHub Repository](https://github.com/moon121314/expense-tracker)
-- [Live API Documentation](https://expense-tracker-adds.onrender.com/docs)
-
-### 3. ML Expense Platform
-
-A machine learning-powered expense platform with model experimentation, monitoring, and drift detection.
-
-**Key Features**
 - Text classification using TF-IDF and Logistic Regression.
-- ML experiment tracking.
-- Model-serving API.
-- Performance monitoring.
-- Data and model drift detection.
+- Experiment tracking with MLflow.
+- REST API for model inference.
+- Performance monitoring and drift detection.
 
-**Tech Stack:** Python, Scikit-learn, FastAPI, MLflow, Docker, Prometheus, Grafana, Evidently.
+**Tech Stack:** Python · Scikit-learn · FastAPI · MLflow · Docker · Prometheus · Grafana · Evidently
 
-- [GitHub Repository](https://github.com/moon121314/ml-expense-platform)
-- [Live API Documentation](https://ml-expense-platform.onrender.com/docs)
+[Repository](https://github.com/moon121314/ml-expense-platform) · [API Documentation](https://ml-expense-platform.onrender.com/docs)
 
-### 4. Docu RAG API
+---
 
-A document-based Retrieval-Augmented Generation API that allows users to retrieve relevant information from documents and generate context-aware answers.
+### 03. [Expense Tracker API](https://github.com/moon121314/expense-tracker)
 
-**Key Features**
-- Document ingestion.
-- Text embedding and vector storage.
+A RESTful backend application for secure expense and transaction management.
+
+**Engineering Highlights**
+
+- JWT-based authentication.
+- Expense CRUD operations, filtering, and pagination.
+- Database migrations with Alembic.
+- Automated testing and continuous integration.
+
+**Tech Stack:** Python · FastAPI · PostgreSQL · SQLAlchemy · Alembic · JWT · Docker
+
+[Repository](https://github.com/moon121314/expense-tracker) · [API Documentation](https://expense-tracker-adds.onrender.com/docs)
+
+---
+
+### 04. [Docu RAG API](https://github.com/moon121314/docu-rag-api)
+
+A document-based Retrieval-Augmented Generation application that retrieves relevant information and generates context-aware responses using an LLM.
+
+**Engineering Highlights**
+
+- Document ingestion and processing.
+- Text embeddings and vector storage.
 - Semantic similarity search.
-- Retrieval-based context for LLM-generated answers.
+- Retrieval-augmented response generation.
 
-**Tech Stack:** FastAPI, LangChain, ChromaDB, Google Gemini API.
+**Tech Stack:** Python · FastAPI · LangChain · ChromaDB · Google Gemini API
 
-- [GitHub Repository](https://github.com/moon121314/docu-rag-api)
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=moon121314&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=moon121314&layout=compact&theme=github_dark&hide_border=true)
-
-### Contribution Graph
-
-![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=moon121314&theme=github-dark&hide_border=true)
+[Repository](https://github.com/moon121314/docu-rag-api)
 
 ---
 
-## 🎯 Current Goals
+## Technical Stack
 
-- Strengthen Python backend engineering and API design.
-- Improve automated testing and software architecture.
-- Deepen database and system design knowledge.
-- Build reliable, production-ready ML applications.
-- Improve cloud deployment and infrastructure skills.
-- Develop practical MLOps workflows.
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in learning, collaborating, and building useful software.
-
-- **Portfolio:** [moon121314.github.io](https://moon121314.github.io/)
-- **LinkedIn:** [Md Kamruzzaman](https://www.linkedin.com/in/kamruzzaman-moon-5a83281b7/)
-- **GitHub:** [moon121314](https://github.com/moon121314)
-- **Email:** [kamruzzamanmoon13@gmail.com](mailto:kamruzzamanmoon13@gmail.com)
+| Category | Technologies |
+| :--- | :--- |
+| **Languages & Backend** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-00796B?style=flat-square&logo=fastapi&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-B91C48?style=flat-square&logo=pydantic&logoColor=white) |
+| **Database & ORM** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-A32929?style=flat-square&logo=sqlalchemy&logoColor=white) ![Alembic](https://img.shields.io/badge/Alembic-475569?style=flat-square) |
+| **Machine Learning & AI** | ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-A6530A?style=flat-square&logo=scikitlearn&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![ChromaDB](https://img.shields.io/badge/ChromaDB-475569?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-6454A4?style=flat-square&logo=googlegemini&logoColor=white) |
+| **DevOps & CI/CD** | ![Docker](https://img.shields.io/badge/Docker-1765A3?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-245CB5?style=flat-square&logo=githubactions&logoColor=white) |
+| **MLOps & Monitoring** | ![MLflow](https://img.shields.io/badge/MLflow-086A91?style=flat-square&logo=mlflow&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-A83E21?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-A94B09?style=flat-square&logo=grafana&logoColor=white) ![Evidently](https://img.shields.io/badge/Evidently-6650A4?style=flat-square) |
 
 ---
 
-⭐ *Building practical software, learning continuously, and connecting Backend Engineering with Machine Learning.*
+## Engineering Focus
+
+- **Backend Engineering:** REST APIs, asynchronous Python, authentication, database design, and concurrency control.
+- **Software Engineering:** Clean architecture, automated testing, maintainability, and reliable application design.
+- **Machine Learning & AI:** Model serving, NLP, RAG, and LLM integration.
+- **MLOps:** Experiment tracking, containerization, CI/CD, model monitoring, and deployment.
+
+## Currently Exploring
+
+- Advanced Python and backend architecture.
+- Distributed systems and system design.
+- Database optimization and performance engineering.
+- Cloud infrastructure and Kubernetes fundamentals.
+- Production ML pipelines and scalable AI applications.
+
+---
+
+<div align="center">
+
+*Building reliable software at the intersection of Backend Engineering and Artificial Intelligence.*
+
+</div>

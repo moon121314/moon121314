@@ -25,13 +25,19 @@ I'm a Python backend developer and machine learning graduate building APIs and A
 
 An event-driven API and dashboard for factory intersections, with traffic state transitions, sensor-event processing, emergency handling, and database concurrency control.
 
+[Live API docs](https://factory-traffic-management-leeq.onrender.com/docs)
+
 ### [ML Expense Platform](https://github.com/moon121314/ml-expense-platform)
 
 An expense classification API using TF-IDF and logistic regression, with MLflow experiment tracking and monitoring for performance and drift.
 
+[Live API docs](https://ml-expense-platform.onrender.com/docs)
+
 ### [Expense Tracker API](https://github.com/moon121314/expense-tracker)
 
 A REST API for expense management with JWT authentication, CRUD operations, filtering, pagination, database migrations, and continuous integration.
+
+[Live API docs](https://expense-tracker-adds.onrender.com/docs)
 
 ### [Docu RAG API](https://github.com/moon121314/docu-rag-api)
 

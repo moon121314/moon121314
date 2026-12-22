@@ -3,7 +3,7 @@
 
 # Md Kamruzzaman
 
-**Python Backend Developer | Machine Learning Graduate**
+**Software Engineering Intern at Felna Tech | Python Backend Developer**
 
 Building reliable APIs and practical AI systems
 
@@ -17,7 +17,7 @@ Building reliable APIs and practical AI systems
 
 ## About
 
-Python backend developer and machine learning graduate building APIs and AI applications. I focus on clean architecture, data consistency, automated testing, and practical model deployment.
+I'm a Software Engineering Intern at Felna Tech and a B.Tech graduate specializing in machine learning. I build and maintain REST APIs with Django and FastAPI, integrate PostgreSQL databases, and contribute backend features and interface updates to the IGL Group website. My projects span automated testing, expense classification, and document question answering. I'm working toward a long-term goal in MLOps.
 
 ## Selected projects
 
@@ -30,7 +30,7 @@ Python backend developer and machine learning graduate building APIs and AI appl
 
 ## Technical toolkit
 
-**Backend & data** · Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic
+**Backend & data** · Python, Django, FastAPI, PostgreSQL, SQLAlchemy, Alembic
 
 **Machine learning & AI** · scikit-learn, LangChain, ChromaDB, Gemini
 
